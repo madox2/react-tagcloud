@@ -54,7 +54,7 @@ function withTagCloudHandlers(elem, tag, cloudHandlers) {
     if (cloudHandlers[handlerName] || origHandlers[handlerName]) {
       acc[handlerName] = (e) => {
         cloudHandlers[handlerName] && cloudHandlers[handlerName](tag, e)
-        origHandlers[handlerName] && origHandlers(e)
+        origHandlers[handlerName] && origHandlers[handlerName](e)
       }
     }
     return acc
